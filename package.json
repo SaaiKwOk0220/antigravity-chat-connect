@@ -1,0 +1,38 @@
+{
+  "name": "antigravity-chat-connect",
+  "version": "0.1.0",
+  "description": "Connect Antigravity to Feishu (and more chat apps) via native Sidecar and Card 2.0 — zero extra LLM API key or public IP needed.",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "keywords": [
+    "antigravity",
+    "feishu",
+    "lark",
+    "chat-bridge",
+    "sidecar",
+    "mcp",
+    "ai-agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SaaiKwOk0220/antigravity-chat-connect.git"
+  },
+  "bin": {
+    "antigravity-chat-connect": "./bin/agy-connect.js",
+    "agy-connect": "./bin/agy-connect.js"
+  },
+  "scripts": {
+    "start": "node bin/agy-connect.js start",
+    "setup": "node bin/agy-connect.js setup",
+    "doctor": "node bin/agy-connect.js doctor",
+    "uninstall-sidecar": "node bin/agy-connect.js uninstall",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.40.0"
+  }
+}
